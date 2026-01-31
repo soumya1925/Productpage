@@ -1,0 +1,111 @@
+.hero-section {
+  padding: 80px 100px;
+}
+
+/* ROW */
+.hero-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap; /* title can wrap, input group won't break */
+}
+
+/* TITLE */
+.hero-title {
+  font-size: 32px;
+  font-weight: 400;
+  color: #242424;
+  text-align: center;
+}
+
+/* INPUT GROUP — NEVER WRAPS */
+.hero-input-group {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  max-width: 100%;
+}
+
+/* INPUT */
+.hero-input {
+  width: 260px;
+  min-width: 0;
+  padding: 12px 16px;
+  background: #d6d6d6;
+  border: none;
+  outline: none;
+  color: #4a4a4a;
+  flex-shrink: 1;
+
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.hero-input::placeholder {
+  color: #7a7a7a;
+}
+
+/* BUTTON */
+.hero-button {
+  padding: 12px 20px;
+  background: #ececec;
+  border: none;
+  cursor: pointer;
+  color: #4a4a4a;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: #c4bdbdcc; /* grey */
+  margin-top: 40px;
+}
+
+.hero-button:hover {
+  background: #e0e0e0;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+@media (max-width: 1024px) {
+  .hero-section {
+    padding: 60px 40px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-input {
+    width: 220px;
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 40px 20px;
+  }
+
+  .hero-title {
+    font-size: 22px;
+  }
+
+  .hero-input {
+    width: 180px;
+  }
+
+  .hero-button {
+    padding: 12px 16px;
+  }
+}

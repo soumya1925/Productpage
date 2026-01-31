@@ -1,0 +1,23 @@
+.support-cta {
+    background: #ecebe6;
+    padding: 60px 40px;
+    text-align: center;
+  }
+  
+  .support-cta h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 300;
+  }
+  
+  .support-btn {
+    background: transparent;
+    border: 1.5px solid #242424;
+    border-radius: 5px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    width: 250px;
+  }
+

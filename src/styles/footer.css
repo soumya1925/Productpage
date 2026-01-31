@@ -1,0 +1,91 @@
+/* WRAPPER */
+.footer-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  gap: 24px;
+  padding: 40px 100px;
+  justify-content: center;
+  scroll-behavior: smooth;
+}
+
+/* FOOTER COLUMN */
+.footer-column {
+  flex: 0 0 250px;
+  scroll-snap-align: center;
+}
+
+/* LINE */
+.footer-column .line {
+  width: 200px;
+  height: 1px;
+  background-color: #c4bdbdcc;
+  margin-bottom: 14px;
+}
+
+/* TEXT */
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-column p {
+  font-size: 14px;
+}
+
+/* ARROW BUTTONS */
+.footer-btn {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #000;
+  color: #fff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.footer-btn.left {
+  left: 10px;
+}
+
+.footer-btn.right {
+  right: 10px;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .footer {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 40px calc(50vw - 260px); /* centers 2 columns */
+  }
+
+  .footer-column {
+    flex: 0 0 250px;
+  }
+
+  .footer-btn {
+    display: block;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+  .footer {
+    padding: 40px calc(50vw - 125px);
+  }
+
+  .footer-column {
+    flex: 0 0 250px;
+  }
+}

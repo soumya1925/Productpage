@@ -1,0 +1,99 @@
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+  }
+  
+  /* Logo */
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Centered nav links */
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .nav-links li {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight:bolder;
+  }
+  
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .arrow {
+    font-size: 16px;   /* increase size */
+    margin-top: 2px;
+    opacity: 0.5;
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-item:hover .arrow {
+    transform: rotate(180deg);
+  }
+  
+  .hamburger {
+    display: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+
+  @media (max-width: 1024px) {
+    .nav-links {
+      gap: 20px;
+    }
+  }
+
+
+  
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: space-between;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: block;
+  }
+
+  /* Hide nav links by default */
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    transform: none;
+    width: 100%;
+    background-color: #f1ff66;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 0;
+    display: none;
+  }
+
+  /* When open */
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    font-size: 18px;
+  }
+}
